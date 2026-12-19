@@ -44,7 +44,9 @@ jobs:
         run: node scripts/try-it-gate.mjs
 
       - name: try-it-result ${{ steps.check.outputs.summary }}
-        run: echo "${{ steps.check.outputs.reason }}"
+        env:
+          REASON: ${{ steps.check.outputs.reason }}
+        run: echo "$REASON"
 
   deploy:
     name: deploy

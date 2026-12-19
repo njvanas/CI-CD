@@ -1,0 +1,6 @@
+# Keep LF in the repo and in working copies, so Windows checkouts stop showing
+# every file as modified (CRLF noise).
+* text=auto eol=lf
+*.png binary
+*.ico binary
+*.svg text eol=lf
